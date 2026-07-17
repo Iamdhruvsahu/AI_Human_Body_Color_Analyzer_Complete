@@ -1,0 +1,114 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.local
+.env.production
+.env.development
+
+# Keep example env file
+!.env.example
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Project Runtime Data
+# =========================
+data/uploads/*
+data/outputs/*
+data/results/*
+
+# Keep folder structure
+!data/uploads/.gitkeep
+!data/outputs/.gitkeep
+!data/results/.gitkeep
+
+# =========================
+# Generated Files
+# =========================
+*.csv
+*.json
+*.xlsx
+*.xls
+
+# Allow config/sample JSON if needed
+!sample*.json
+!config*.json
+
+# =========================
+# ML / Computer Vision Model Files
+# =========================
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.h5
+*.pkl
+*.joblib
+*.weights
+
+# =========================
+# Media / Test Uploads
+# =========================
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+
+# =========================
+# Cache / Build
+# =========================
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
